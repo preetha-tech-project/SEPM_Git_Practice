@@ -1,1 +1,2 @@
 This file was created in feature-branch.
+This is a temporary change for stash.
